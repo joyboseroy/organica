@@ -1,0 +1,9 @@
+arm,seen,unseen,twin_gap,seen_vs_adult,seen_ci,unseen_vs_adult,unseen_ci
+born adult,0.934,0.771,0.165,0.0,0.0,0.0,0.0
+growing brain,0.915,0.719,0.187,-0.02,0.01,-0.052,0.036
+early plasticity,0.906,0.74,0.204,-0.029,0.012,-0.031,0.031
+early exploration,0.954,0.822,0.139,0.019,0.009,0.051,0.017
+maturing child,0.93,0.761,0.178,-0.004,0.009,-0.01,0.043
+adult with caregiver,0.816,0.65,0.217,-0.119,0.026,-0.121,0.048
+curious with caregiver,0.864,0.717,0.21,-0.071,0.019,-0.054,0.045
+child with caregiver,0.947,0.911,0.138,0.013,0.014,0.14,0.067
